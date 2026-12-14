@@ -1,0 +1,13 @@
+{
+  "name": "ai-subagent-pack",
+  "owner": { "name": "NHTanvir" },
+  "plugins": [
+    {
+      "name": "ai-subagent-pack",
+      "source": "./",
+      "description": "24 least-privilege coding subagents for Claude Code.",
+      "version": "0.1.0",
+      "agents": "./dist/claude"
+    }
+  ]
+}
