@@ -1,0 +1,48 @@
+{
+  "name": "ai-subagent-pack",
+  "version": "0.1.0",
+  "description": "24 least-privilege coding subagents, written once and installed natively into Claude Code or Gemini CLI.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "keywords": [
+    "claude-code",
+    "gemini-cli",
+    "subagents",
+    "ai-agents",
+    "code-review"
+  ],
+  "bin": {
+    "ai-subagent-pack": "lib/cli.js"
+  },
+  "files": [
+    "lib",
+    "agents",
+    "dist",
+    ".claude-plugin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsup",
+    "build:agents": "node lib/cli.js build",
+    "lint:agents": "node lib/cli.js lint",
+    "typecheck": "tsc --noEmit",
+    "format": "biome check --write .",
+    "check": "biome check . && tsc --noEmit && vitest run",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "yaml": ">=2.9 <3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "tsup": "9.0.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
